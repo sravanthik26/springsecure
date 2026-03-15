@@ -13,6 +13,7 @@ import java.util.List;
 
 @RestController
 public class HelloController {
+    
     List<Student> students = new ArrayList<>(List.of(
             new Student(1, "John", 85),
             new Student(2, "Alice", 90),
